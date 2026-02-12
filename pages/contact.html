@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tung Ma Express: Contact Page</title>
+    <link rel="icon" type="image/png" href="../assets/images/tungma-logo-3-removebg-preview.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/contact.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <!-- Contact Page Header -->
+    <header class="contact-header">
+        <div class="container-fluid">
+            <nav class="d-flex flex-row justify-content-between align-items-center">
+                <!-- Logo Section -->
+                <div class="d-flex align-items-center">
+                    <a href="index.html" class="d-flex align-items-center text-decoration-none">
+                        <img src ="../assets/images/tungma-logo-3-removebg-preview.png" alt="Tung Ma Express Logo" class="logo me-2" style="height: 75px; cursor: pointer;">
+                        <h4 class="mb-0 ms-2 ms-md-4 fs-6 fs-md-5">Tung Ma Express - Contact Us</h4>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contact Page Content -->
+    <main class="container my-5 px-4 px-lg-3">
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper mx-auto">
+            <div class="px-3 px-md-5 py-4">
+                <h4 class="mb-3">Get in Touch with Tung Ma Express</h4>
+                <p class="text-muted mb-4">If you have any inquiries regarding your delivery, please reach out to us using the form below and we will contact you shortly.</p>
+                
+                <form id="contactForm">
+                    <div class="row g-3">
+                        <div class="col-12 col-md-6">
+                            <label for="name" class="form-label">Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" id="name" placeholder="Your name" required>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <label for="email" class="form-label">Email address <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                        </div>
+                        <div class="col-12">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" class="form-control" id="subject" placeholder="Subject of your message">
+                        </div>
+                        <div class="col-12">
+                            <label for="message" class="form-label">Message <span class="text-danger">*</span></label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Your message" required></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="submit-btn fw-semibold px-5">Send Message</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="row mt-5 g-4">
+            <div class="col-12 col-md-4">
+                <div class="contact-info-card text-center p-4">
+                    <div class="icon-wrapper mb-3">
+                        <i class="bi bi-geo-alt-fill"></i>
+                    </div>
+                    <h5>Address</h5>
+                    <p class="text-muted mb-0">Tung Ma Express (Courier Service) Batu 3 1/2, Jalan Utara, 90000 Sandakan, Sabah</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="contact-info-card text-center p-4">
+                    <div class="icon-wrapper mb-3">
+                        <i class="bi bi-telephone-fill"></i>
+                    </div>
+                    <h5>Phone</h5>
+                    <p class="text-muted mb-0">Sandakan Courier Service: 089-228904</p>
+                    <p class="text-muted mb-0">Kota Kinabalu Courier Service: 013-883 2277</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="contact-info-card text-center p-4">
+                    <div class="icon-wrapper mb-3">
+                        <i class="bi bi-envelope-fill"></i>
+                    </div>
+                    <h5>Email</h5>
+                    <!-- Later this bit can be changed -->
+                    <p class="text-muted mb-0">info@tungmaexpress.com<br>&nbsp;</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="footer-content text-center py-4">
+            <p class="mb-0">&copy; 2025 Tung Ma Express. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/contact.js"></script>
+</body>
+</html>

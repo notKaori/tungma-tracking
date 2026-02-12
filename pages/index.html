@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tung Ma Express: Home Page</title>
+    <link rel="icon" type="image/png" href="../assets/images/tungma-logo-3-removebg-preview.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <!-- Customer Header -->
+    <header class="home-header">
+        <div class="container-fluid">
+            <nav class="d-flex flex-row justify-content-between align-items-center">
+                <!-- Logo Section -->
+                <div class="d-flex align-items-center">
+                    <a href="index.html" class="d-flex align-items-center text-decoration-none">
+                        <img src ="../assets/images/tungma-logo-3-removebg-preview.png" alt="Tung Ma Express Logo" class="logo me-2" style="height: 75px; cursor: pointer;">
+                        <h4 class="mb-0 ms-2 ms-md-4 fs-6 fs-md-5">Tung Ma Express</h4>
+                    </a>
+                </div>
+                <!-- Action Buttons-->
+                <div class="d-flex gap-2 me-3">
+                    <a href="contact.html" class="btn btn-sm btn-outline-light px-3 py-2">
+                        <i class="bi bi-envelope-at-fill me-3 d-none d-sm-inline "></i>Contact Us
+                    </a>
+                </div>
+            </nav>
+            
+            <!-- Welcome Content inside Header -->
+            <div class="welcome-content text-center px-3 mt-4 mb-3">
+                <p class="welcome-subtitle mb-3 fs-6 fs-md-5">Your reliable partner in express delivery services.</p>
+                <h1 class="welcome-title fw-bold mb-0 display-6 display-md-3">Welcome to Tung Ma Express Customer Page!</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Calendar Image Section -->
+    <section class="calendar-hero py-3" aria-label="Tung Ma Express Calendar">
+        <picture>
+            <source media="(max-width: 768px)" srcset="../assets/images/Calendar%202026%20-%20Mobile%20View.png">
+            <img src="../assets/images/Calendar%202026%20-%20Full.png" alt="Tung Ma Express 2026 Calendar">
+        </picture>
+    </section>
+
+    <main class="container my-5 px-4 px-lg-3">
+        <!-- Tracking Area -->
+        <section>
+            <div class="tracking-wrapper mx-auto py-3 py-md-4 px-3 px-md-4">
+                <div class="d-flex flex-column flex-lg-row justify-content-center align-items-center gap-3 gap-lg-4">
+                    <h5 class="mb-0 text-center text-lg-start">Enter your bill code:</h5>
+                    <div class="form-section d-flex flex-column flex-sm-row gap-3">
+                        <input type="text" id="billCode" class="form-control px-4 py-2" placeholder="eg. BILL000001">
+                        <button id="trackButton" class="track-btn fw-semibold px-4 py-2">Track</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Area -->
+        <section class="my-5">
+            <div class="content-area text-center">
+                <h2 class="mb-4">Why Choose Tung Ma Express?</h2>
+                <p class="mb-3">At Tung Ma Express, we pride ourselves on providing fast, reliable, and affordable delivery services. Our dedicated team ensures that your packages reach their destination safely and on time.</p>
+                <p>Experience the difference with Tung Ma Express - where customer satisfaction is our top priority!</p>
+                <!-- More content area to be add here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content text-center py-4">
+            <p class="mb-0">&copy; 2025 Tung Ma Express. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+</html>

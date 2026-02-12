@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #eaeaea;
+    min-height: 100vh;
+    padding-bottom: 2rem;
+}
+
+/* Header Styles */
+.tracking-header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #1a1a1a;
+    padding: 1rem 0;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.tracking-header nav h4 {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+/* Tracking Number Wrapper */
+.tracking-number-wrapper {
+    max-width: 1000px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.tracking-number-wrapper .form-control {
+    max-width: 450px;
+    border-radius: 15px;
+    border: 2px solid #d6b82e;
+    font-size: 18px;
+    background-color: #f8f9fa;
+}
+
+.tracking-number-wrapper h5 {
+    color: #333;
+    font-weight: semibold;
+}
+
+/* Tracking Info Wrapper */
+.tracking-info-wrapper {
+    max-width: 1000px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.tracking-info-wrapper h4 {
+    color: #333;
+    font-weight: 600;
+}
+
+/* Info Cards */
+.info-card {
+    background: #f8f9fa;
+    border-radius: 15px;
+    border: 1px solid #e0e0e0;
+    height: 100%;
+}
+
+.info-card h6 {
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-item .label {
+    font-weight: 500;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.info-item .value {
+    font-weight: 600;
+    color: #333;
+    text-align: right;
+}
+
+/* Action Buttons */
+.print-btn,
+.contact-btn {
+    border: none;
+    border-radius: 25px;
+    padding: 0.75rem 2rem;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+.print-btn {
+    background-color: #d6b82e;
+    color: #000;
+}
+
+.print-btn:hover {
+    background-color: #c5a123;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(214, 184, 46, 0.3);
+}
+
+.contact-btn {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.contact-btn:hover {
+    background-color: #5a6268;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(108, 117, 125, 0.3);
+}
+
+/* Back Button */
+.btn-outline-secondary {
+    border-radius: 20px;
+    padding: 0.5rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-secondary:hover {
+    transform: translateX(-5px);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .tracking-info-wrapper {
+        border-radius: 20px;
+    }
+
+    .tracking-number-wrapper .form-control {
+        max-width: 100%;
+    }
+
+    .print-btn,
+    .contact-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .info-item {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+
+    .info-item .value {
+        text-align: left;
+    }
+}
