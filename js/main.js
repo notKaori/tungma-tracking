@@ -4,19 +4,14 @@ window.addEventListener('scroll', function () {
 
     if (!header) return;
 
-    const stickThreshold = 100;
-    const unstickThreshold = 50;
-
-    document.body.style.transition = 'padding-top 0.4s ease-in-out';
+    const stickThreshold = 50;
 
     if (window.scrollY > stickThreshold) {
         if (!header.classList.contains('sticky')) {
-            document.body.style.paddingTop = header.offsetHeight + 'px';
             header.classList.add('sticky');
         }
-    } else if (window.scrollY < unstickThreshold) {
+    } else {
         if (header.classList.contains('sticky')) {
-            document.body.style.paddingTop = '0';
             header.classList.remove('sticky');
         }
     }
